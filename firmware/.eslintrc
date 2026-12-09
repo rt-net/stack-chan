@@ -17,6 +17,8 @@
     "eslint-plugin-tsdoc"
   ],
   "rules": {
+    "no-constant-binary-expression": "off",
+    "no-unused-private-class-members": "off",
     "@typescript-eslint/no-explicit-any": "warn",
     "@typescript-eslint/no-unused-vars": ["warn", { "caughtErrors": "none" }],
     "tsdoc/syntax": "warn",
